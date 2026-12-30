@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MDF Purchase FMS</title>
+<meta name="theme-color" content="#4f46e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Purchase FMS">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EP%3C/text%3E%3C/svg%3E">
+<!--
+  ============================================================
+  SIRF YE EK LINE BADALNI HAI – aur woh bhi tabhi jab
+  Apps Script mein "New deployment" banaya ho.
+  "Manage deployments → Edit → New version" karne par link SAME rehta hai,
+  to is file ko kabhi badalna nahi padega.
+  ============================================================
+-->
+<script>
+  var APP_URL = 'https://script.google.com/macros/s/AKfycbzFKxf6rJz6hRYiGVNM0K9At2o2vVAB4fCwCvDgDsK_9v6Zuo79sqmupqk8vh4_il-ezQ/exec';
+</script>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(160deg,#eef2ff,#f8fafc);color:#0f172a}
+  .card{width:min(92vw,380px);background:#fff;border-radius:22px;padding:30px 24px;text-align:center;box-shadow:0 12px 40px rgba(79,70,229,.15)}
+  .logo{width:72px;height:72px;border-radius:20px;background:#4f46e5;color:#fff;font-size:36px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  h1{font-size:21px;margin:0 0 4px}
+  p{color:#64748b;margin:0 0 20px;font-size:14px}
+  .spin{width:34px;height:34px;border:4px solid #e0e7ff;border-top-color:#4f46e5;border-radius:50%;margin:0 auto 18px;animation:s 1s linear infinite}
+  @keyframes s{to{transform:rotate(360deg)}}
+  a.btn{display:block;padding:15px;border-radius:14px;background:#4f46e5;color:#fff;font-weight:700;text-decoration:none;font-size:16px}
+  small{display:block;margin-top:14px;color:#94a3b8;font-size:12px}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">P</div>
+    <h1>MDF Purchase FMS</h1>
+    <p>App khul raha hai…</p>
+    <div class="spin"></div>
+    <a class="btn" id="go" href="#">App kholein →</a>
+    <small>Apne aap na khule to upar ka button dabayein</small>
+  </div>
+<script>
+  document.getElementById('go').href = APP_URL;
+  // seedha app par bhej do (back dabane par yahi page wapas na aaye isliye replace)
+  setTimeout(function () { location.replace(APP_URL); }, 400);
+</script>
+</body>
+</html>
